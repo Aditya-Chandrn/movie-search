@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>OpenLibrary Search</title>
+    <script type="module" src="./src/app.js"></script>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 720px;
+        margin: 2rem auto;
+      }
+      #status {
+        margin: 0.5rem 0;
+        min-height: 1.2em;
+        color: #444;
+      }
+      #results li {
+        margin: 0.25rem 0;
+      }
+      #retry {
+        margin-top: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Movie Search</h1>
+      <label
+        >Search:
+        <input id="q" placeholder="Search a movie…" />
+      </label>
+      <div id="status"></div>
+      <div style="display: flex; justify-content: space-between">
+        <h1>Results</h1>
+        <div style="display: flex; gap: 20px">
+          <button id="home">
+            <h2>Home 🏠</h2>
+          </button>
+          <button id="favorites">
+            <h2>Favorites ❤️</h2>
+          </button>
+        </div>
+      </div>
+      <div id="results"></div>
+      <!-- <button id="retry" hidden>Retry</button> -->
+    </main>
+  </body>
+</html>
